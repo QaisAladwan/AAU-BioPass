@@ -1,0 +1,10 @@
+{
+ "folders":[{"path":"."}],
+ "launch":{"version":"0.2.0","configurations":[{
+ "name":"Run AAU-BioPass","type":"node","request":"launch",
+ "program":"${workspaceFolder}/AAU-Run.cjs",
+ "cwd":"${workspaceFolder}","console":"internalConsole",
+ "outputCapture":"std","autoAttachChildProcesses":false,
+ "serverReadyAction":{"pattern":"BIOPASS_READY (http://localhost:5173/)","uriFormat":"%s","action":"openExternally"}
+ }]}
+}
